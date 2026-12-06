@@ -1,3 +1,4 @@
+https://punit-singh-collab.github.io/Netflix-SQL-Data-Analysis/
 # Netflix-SQL-Data-Analysis
 Netflix SQL Data Analysis
 This project is a Netflix Catalog SQL Data Analysis script (netflix_sql project.sql) built around a netflix_db relational database and a single netflix catalog table. It explores catalog composition, release trends, content ratings, creator/cast/country breakdowns, and keyword-based description tagging.
